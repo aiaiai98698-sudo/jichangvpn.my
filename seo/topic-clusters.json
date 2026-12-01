@@ -1,0 +1,117 @@
+{
+  "updatedAt": "2026-12-01",
+  "clusters": [
+    {
+      "id": "airport",
+      "hub": "/airport/",
+      "spokes": [
+        "/airport/ranking/",
+        "/airport/budget/",
+        "/airport/stable/",
+        "/airport/one-time/",
+        "/airport/free/",
+        "/airport/subscription/"
+      ]
+    },
+    {
+      "id": "vpn",
+      "hub": "/vpn/",
+      "spokes": [
+        "/vpn/ranking/",
+        "/vpn/free/",
+        "/vpn/paid/",
+        "/vpn/privacy/",
+        "/vpn/alternatives/"
+      ]
+    },
+    {
+      "id": "compare",
+      "hub": "/compare/",
+      "spokes": [
+        "/compare/airport-vs-vpn/",
+        "/compare/cost/",
+        "/compare/privacy/",
+        "/compare/performance/",
+        "/compare/free-vs-paid/",
+        "/compare/guangsu-vs-twilight/",
+        "/compare/guangsu-vs-flycat/",
+        "/compare/guangsu-vs-xiaoming/"
+      ]
+    },
+    {
+      "id": "brands",
+      "hub": "/brands/",
+      "spokes": [
+        "/brands/airport/",
+        "/brands/vpn/",
+        "/brands/airport/guangsu/",
+        "/brands/airport/twilight/",
+        "/brands/airport/flycat/",
+        "/brands/airport/breezenet/",
+        "/brands/airport/dalaoyun/",
+        "/brands/airport/xingdaomeng/",
+        "/brands/airport/yinxingren/",
+        "/brands/airport/xiaoming-cloud/",
+        "/brands/airport/wuyou-link/",
+        "/brands/airport/weitu/",
+        "/brands/airport/firefly/",
+        "/brands/airport/ermaoyun/"
+      ]
+    },
+    {
+      "id": "pricing",
+      "hub": "/pricing/",
+      "spokes": [
+        "/pricing/airport/",
+        "/pricing/vpn/",
+        "/pricing/one-time/",
+        "/pricing/coupons/"
+      ]
+    },
+    {
+      "id": "clients",
+      "hub": "/clients/",
+      "spokes": [
+        "/clients/windows/",
+        "/clients/android/",
+        "/clients/ios/",
+        "/clients/macos/",
+        "/clients/linux/",
+        "/clients/openwrt/",
+        "/clients/clash/",
+        "/clients/shadowrocket/"
+      ]
+    },
+    {
+      "id": "scenarios",
+      "hub": "/scenarios/",
+      "spokes": [
+        "/scenarios/#beginner",
+        "/scenarios/#ai",
+        "/scenarios/#streaming",
+        "/scenarios/#budget"
+      ]
+    },
+    {
+      "id": "lab",
+      "hub": "/lab/",
+      "spokes": [
+        "/lab/airport-performance/",
+        "/lab/vpn-performance/",
+        "/lab/nodes/",
+        "/lab/lines-and-protocols/",
+        "/lab/methodology/"
+      ]
+    },
+    {
+      "id": "help",
+      "hub": "/help/",
+      "spokes": [
+        "/help/tools/",
+        "/help/troubleshooting/",
+        "/help/risks/",
+        "/help/faq/"
+      ]
+    }
+  ]
+}

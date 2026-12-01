@@ -1,0 +1,28 @@
+{
+  "hubPaths": [
+    [
+      "/",
+      "/compare/airport-vs-vpn/",
+      "/brands/airport/guangsu/",
+      "/pricing/airport/"
+    ],
+    [
+      "/vpn/",
+      "/brands/vpn/",
+      "/compare/cost/",
+      "/help/tools/"
+    ],
+    [
+      "/clients/",
+      "/clients/clash/",
+      "/brands/airport/",
+      "/brands/airport/guangsu/"
+    ],
+    [
+      "/lab/",
+      "/lab/airport-performance/",
+      "/compare/",
+      "/brands/airport/"
+    ]
+  ]
+}

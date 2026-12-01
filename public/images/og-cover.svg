@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#F5F7FA"/>
+  <rect x="48" y="48" width="1104" height="534" rx="24" fill="#FFFFFF" stroke="#DFE6ED" stroke-width="2"/>
+  <rect x="84" y="88" width="460" height="454" rx="18" fill="#EAF1FA" stroke="#C5DAEE" stroke-width="1.5"/>
+  <rect x="656" y="88" width="460" height="454" rx="18" fill="#EAF4F1" stroke="#C2E0D8" stroke-width="1.5"/>
+  <circle cx="600" cy="315" r="46" fill="#172C46"/>
+  <text x="600" y="324" text-anchor="middle" font-family="ui-monospace, monospace" font-size="24" font-weight="800" fill="#FFFFFF">VS</text>
+  <text x="120" y="156" font-family="system-ui, 'PingFang SC', sans-serif" font-size="22" font-weight="700" fill="#3975B9">SYSTEM A · 机场订阅服务</text>
+  <text x="120" y="212" font-family="system-ui, 'PingFang SC', sans-serif" font-size="38" font-weight="800" fill="#172B40">32家品牌档案</text>
+  <text x="120" y="264" font-family="system-ui, 'PingFang SC', sans-serif" font-size="22" fill="#475569">IEPL / IPLC · Clash / Shadowrocket</text>
+  <text x="120" y="308" font-family="system-ui, 'PingFang SC', sans-serif" font-size="22" fill="#475569">月付 · 年付 · 一次性不限时</text>
+  <text x="692" y="156" font-family="system-ui, 'PingFang SC', sans-serif" font-size="22" font-weight="700" fill="#397C75">SYSTEM B · 传统商业VPN</text>
+  <text x="692" y="212" font-family="system-ui, 'PingFang SC', sans-serif" font-size="38" font-weight="800" fill="#172B40">隐私与续费研究</text>
+  <text x="692" y="264" font-family="system-ui, 'PingFang SC', sans-serif" font-size="22" fill="#475569">WireGuard / OpenVPN · 原生应用</text>
+  <text x="692" y="308" font-family="system-ui, 'PingFang SC', sans-serif" font-size="22" fill="#475569">首期优惠 vs 续费总成本核算</text>
+  <text x="120" y="492" font-family="system-ui, 'PingFang SC', sans-serif" font-size="28" font-weight="800" fill="#172C46">机场VPN · jichangvpn.my</text>
+  <text x="692" y="492" font-family="ui-monospace, monospace" font-size="18" font-weight="600" fill="#64748B">Dual Connect Intelligence</text>
+</svg>

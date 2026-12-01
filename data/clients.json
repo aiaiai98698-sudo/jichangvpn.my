@@ -1,0 +1,823 @@
+[
+  {
+    "clientId": "clash-verge-rev",
+    "name": "Clash Verge Rev",
+    "category": "third-party",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "architectures": [
+      "x64",
+      "ARM64 (Apple Silicon / Windows ARM)"
+    ],
+    "cores": [
+      "Mihomo (Clash.Meta)"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2",
+      "TUIC",
+      "WireGuard"
+    ],
+    "configFormats": [
+      "Clash YAML"
+    ],
+    "pricingModel": "免费开源",
+    "maintenanceStatus": "活跃维护",
+    "officialUrl": "https://github.com/clash-verge-rev/clash-verge-rev",
+    "downloadChannel": "GitHub Releases",
+    "highlights": "Mihomo 内核、订阅管理、规则分流、TUN 模式，兼顾新手与进阶桌面用户",
+    "securityNotice": "请仅从官方 GitHub Releases 下载，macOS 区分 Intel 与 Apple Silicon 安装包。",
+    "lastVerified": "2026-12-01"
+  },
+  {
+    "clientId": "v2rayn",
+    "name": "v2rayN",
+    "category": "third-party",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "architectures": [
+      "x64",
+      "ARM64"
+    ],
+    "cores": [
+      "Xray-core",
+      "sing-box",
+      "Mihomo"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2",
+      "WireGuard"
+    ],
+    "configFormats": [
+      "节点分享链接",
+      "通用订阅",
+      "sing-box JSON"
+    ],
+    "pricingModel": "免费开源",
+    "maintenanceStatus": "活跃维护",
+    "officialUrl": "https://github.com/2dust/v2rayN",
+    "downloadChannel": "GitHub Releases",
+    "highlights": "老牌多核心桌面代理客户端，支持 Xray/sing-box 多内核与细致节点管理",
+    "securityNotice": "注意区分 SelfContained 与依赖 .NET 运行时的压缩包版本。",
+    "lastVerified": "2026-12-01"
+  },
+  {
+    "clientId": "flclash",
+    "name": "FlClash",
+    "category": "third-party",
+    "platforms": [
+      "Windows",
+      "Android",
+      "macOS",
+      "Linux"
+    ],
+    "architectures": [
+      "x64",
+      "ARM64",
+      "arm64-v8a"
+    ],
+    "cores": [
+      "Mihomo"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2"
+    ],
+    "configFormats": [
+      "Clash YAML"
+    ],
+    "pricingModel": "免费开源",
+    "maintenanceStatus": "活跃维护",
+    "officialUrl": "https://github.com/chen08209/FlClash",
+    "downloadChannel": "GitHub Releases",
+    "highlights": "基于 Flutter 的跨平台 Mihomo 客户端，界面简洁、多端体验一致",
+    "securityNotice": "从官方 GitHub 仓库获取对应架构安装包。",
+    "lastVerified": "2026-12-01"
+  },
+  {
+    "clientId": "clash-nyanpasu",
+    "name": "Clash Nyanpasu",
+    "category": "third-party",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "architectures": [
+      "x64",
+      "ARM64"
+    ],
+    "cores": [
+      "Mihomo",
+      "Clash Premium (历史)",
+      "Clash-rs"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2"
+    ],
+    "configFormats": [
+      "Clash YAML"
+    ],
+    "pricingModel": "免费开源",
+    "maintenanceStatus": "活跃维护",
+    "officialUrl": "https://github.com/libnyanpasu/clash-nyanpasu",
+    "downloadChannel": "GitHub Releases",
+    "highlights": "现代化 Clash 图形界面，主打配置增强与多内核切换",
+    "securityNotice": "进阶配置合并功能建议先备份原始订阅配置。",
+    "lastVerified": "2026-12-01"
+  },
+  {
+    "clientId": "hiddify",
+    "name": "Hiddify",
+    "category": "third-party",
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS",
+      "macOS",
+      "Linux"
+    ],
+    "architectures": [
+      "x64",
+      "ARM64",
+      "arm64-v8a"
+    ],
+    "cores": [
+      "sing-box"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2",
+      "TUIC",
+      "WireGuard"
+    ],
+    "configFormats": [
+      "通用订阅",
+      "Clash YAML",
+      "sing-box JSON"
+    ],
+    "pricingModel": "免费开源",
+    "maintenanceStatus": "活跃维护",
+    "officialUrl": "https://github.com/hiddify/hiddify-app",
+    "downloadChannel": "GitHub / 应用商店",
+    "highlights": "多协议自动节点选择、兼容多种订阅格式，跨全平台且新手友好",
+    "securityNotice": "iOS 地区上架情况随 App Store 区域变化。",
+    "lastVerified": "2026-12-01"
+  },
+  {
+    "clientId": "karing",
+    "name": "Karing",
+    "category": "third-party",
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS",
+      "macOS",
+      "Linux"
+    ],
+    "architectures": [
+      "x64",
+      "ARM64"
+    ],
+    "cores": [
+      "sing-box"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2",
+      "TUIC"
+    ],
+    "configFormats": [
+      "Clash YAML",
+      "sing-box",
+      "通用订阅"
+    ],
+    "pricingModel": "免费",
+    "maintenanceStatus": "活跃维护",
+    "officialUrl": "https://github.com/KaringX/karing",
+    "downloadChannel": "GitHub / App Store",
+    "highlights": "sing-box 系全平台客户端，主打多订阅整合与新手向路由配置",
+    "securityNotice": "iOS 端需使用非中国大陆区 Apple ID 下载。",
+    "lastVerified": "2026-12-01"
+  },
+  {
+    "clientId": "clash-mi",
+    "name": "Clash Mi",
+    "category": "third-party",
+    "platforms": [
+      "Windows",
+      "Android",
+      "iOS",
+      "macOS",
+      "Linux"
+    ],
+    "architectures": [
+      "x64",
+      "ARM64"
+    ],
+    "cores": [
+      "Mihomo"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2"
+    ],
+    "configFormats": [
+      "Clash YAML"
+    ],
+    "pricingModel": "免费",
+    "maintenanceStatus": "活跃维护",
+    "officialUrl": "https://github.com/KaringX/clashmi",
+    "downloadChannel": "GitHub / App Store",
+    "highlights": "全平台 Mihomo 图形客户端，支持标准 Clash YAML 配置",
+    "securityNotice": "确认与所用机场订阅协议一致。",
+    "lastVerified": "2026-12-01"
+  },
+  {
+    "clientId": "mihomo-party",
+    "name": "Mihomo Party",
+    "category": "third-party",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "architectures": [
+      "x64",
+      "ARM64"
+    ],
+    "cores": [
+      "Mihomo"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2"
+    ],
+    "configFormats": [
+      "Clash YAML"
+    ],
+    "pricingModel": "免费开源",
+    "maintenanceStatus": "需核实最新维护状态",
+    "officialUrl": "https://github.com/mihomo-party-org/mihomo-party",
+    "downloadChannel": "GitHub（需核实仓库活跃度）",
+    "highlights": "Mihomo 配置与分流管理，适合历史教程与配置迁移场景",
+    "securityNotice": "资料明确提示应单独关注其维护状态，不宜未经核实就标为首选。",
+    "lastVerified": "2026-12-01"
+  },
+  {
+    "clientId": "v2rayng",
+    "name": "v2rayNG",
+    "category": "third-party",
+    "platforms": [
+      "Android"
+    ],
+    "architectures": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "universal"
+    ],
+    "cores": [
+      "Xray-core"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2",
+      "WireGuard"
+    ],
+    "configFormats": [
+      "节点链接",
+      "通用订阅"
+    ],
+    "pricingModel": "免费开源",
+    "maintenanceStatus": "活跃维护",
+    "officialUrl": "https://github.com/2dust/v2rayNG",
+    "downloadChannel": "GitHub Releases",
+    "highlights": "Android 端最常用的 Xray 系开源客户端，轻量稳定、支持订阅导入",
+    "securityNotice": "优先下载 arm64-v8a 官方签名包，避免第三方修改版。",
+    "lastVerified": "2026-12-01"
+  },
+  {
+    "clientId": "clash-meta-android",
+    "name": "Clash Meta for Android",
+    "category": "third-party",
+    "platforms": [
+      "Android"
+    ],
+    "architectures": [
+      "arm64-v8a",
+      "universal"
+    ],
+    "cores": [
+      "Mihomo (Clash.Meta)"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2"
+    ],
+    "configFormats": [
+      "Clash YAML"
+    ],
+    "pricingModel": "免费开源",
+    "maintenanceStatus": "维护活跃度中等（可选 FlClash 替代）",
+    "officialUrl": "https://github.com/MetaCubeX/ClashMetaForAndroid",
+    "downloadChannel": "GitHub Releases",
+    "highlights": "安卓端 Mihomo 规则代理客户端，经典 Clash 配置兼容",
+    "securityNotice": "注意勿与已停更的原版 Clash for Android 混淆。",
+    "lastVerified": "2026-12-01"
+  },
+  {
+    "clientId": "nekobox-android",
+    "name": "NekoBox for Android",
+    "category": "third-party",
+    "platforms": [
+      "Android"
+    ],
+    "architectures": [
+      "arm64-v8a"
+    ],
+    "cores": [
+      "sing-box"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2",
+      "TUIC"
+    ],
+    "configFormats": [
+      "通用订阅",
+      "sing-box JSON"
+    ],
+    "pricingModel": "免费开源",
+    "maintenanceStatus": "维护资源有限",
+    "officialUrl": "https://github.com/MatsuriDayo/NekoBoxForAndroid",
+    "downloadChannel": "仅限官方 GitHub Releases",
+    "highlights": "面向进阶用户的 sing-box 安卓客户端",
+    "securityNotice": "重要警告：官方明确提醒切勿下载已被第三方控制的 Google Play 同名版本！",
+    "lastVerified": "2026-12-01"
+  },
+  {
+    "clientId": "sing-box",
+    "name": "sing-box 官方客户端 (SFA / SFI / SFM)",
+    "category": "third-party",
+    "platforms": [
+      "Android",
+      "iOS",
+      "macOS",
+      "Linux"
+    ],
+    "architectures": [
+      "ARM64",
+      "x64"
+    ],
+    "cores": [
+      "sing-box"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2",
+      "TUIC",
+      "WireGuard"
+    ],
+    "configFormats": [
+      "原生 sing-box JSON"
+    ],
+    "pricingModel": "免费开源",
+    "maintenanceStatus": "官方活跃维护",
+    "officialUrl": "https://sing-box.sagernet.org/",
+    "downloadChannel": "官方文档 / App Store / GitHub",
+    "highlights": "sing-box 官方跨平台客户端体系（SFA/SFI/SFM），适合原生 JSON 配置文件",
+    "securityNotice": "对新手配置门槛较高，通常需机场提供原生 sing-box 订阅。",
+    "lastVerified": "2026-12-01"
+  },
+  {
+    "clientId": "shadowrocket",
+    "name": "Shadowrocket（小火箭）",
+    "category": "third-party",
+    "platforms": [
+      "iOS"
+    ],
+    "architectures": [
+      "ARM64 (iPhone / iPad)"
+    ],
+    "cores": [
+      "自研多协议内核"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2",
+      "WireGuard"
+    ],
+    "configFormats": [
+      "通用订阅",
+      "Shadowrocket 配置",
+      "节点链接"
+    ],
+    "pricingModel": "买断付费（美区 App Store 标价，以实际地区商店为准）",
+    "maintenanceStatus": "活跃维护",
+    "officialUrl": "https://apps.apple.com/us/app/shadowrocket/id932747118",
+    "downloadChannel": "非国区 App Store",
+    "highlights": "iOS 生态最普及的规则代理客户端，支持几乎所有机场订阅与流量请求查看",
+    "securityNotice": "付费应用，需使用海外 Apple ID 购买正版，切勿在系统设置登录来路不明的共享 ID。",
+    "lastVerified": "2026-12-01"
+  },
+  {
+    "clientId": "stash",
+    "name": "Stash",
+    "category": "third-party",
+    "platforms": [
+      "iOS",
+      "macOS"
+    ],
+    "architectures": [
+      "ARM64"
+    ],
+    "cores": [
+      "Clash 兼容内核"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2"
+    ],
+    "configFormats": [
+      "Clash YAML"
+    ],
+    "pricingModel": "买断付费（以 App Store 当期价格为准）",
+    "maintenanceStatus": "活跃维护",
+    "officialUrl": "https://stash.wiki/",
+    "downloadChannel": "非国区 App Store",
+    "highlights": "iOS 上高度兼容 Clash YAML 规则、策略组与覆写功能的商业客户端",
+    "securityNotice": "付费应用，适合已有成熟 Clash 配置的苹果生态用户。",
+    "lastVerified": "2026-12-01"
+  },
+  {
+    "clientId": "quantumult-x",
+    "name": "Quantumult X（圈 X）",
+    "category": "third-party",
+    "platforms": [
+      "iOS"
+    ],
+    "architectures": [
+      "ARM64"
+    ],
+    "cores": [
+      "自研内核"
+    ],
+    "protocols": [
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "VLESS (按版本支持)"
+    ],
+    "configFormats": [
+      "Quantumult X 配置 / 节点订阅"
+    ],
+    "pricingModel": "买断付费（美区 App Store）",
+    "maintenanceStatus": "商业维护",
+    "officialUrl": "https://apps.apple.com/us/app/quantumult-x/id1443988620",
+    "downloadChannel": "非国区 App Store",
+    "highlights": "主打强大规则分流、HTTP 请求重写、脚本与 DNS 自定义的进阶 iOS 工具",
+    "securityNotice": "配置语法独立，新手上手门槛高于 Shadowrocket。",
+    "lastVerified": "2026-12-01"
+  },
+  {
+    "clientId": "surge",
+    "name": "Surge 5 / Surge Mac",
+    "category": "third-party",
+    "platforms": [
+      "iOS",
+      "macOS"
+    ],
+    "architectures": [
+      "ARM64",
+      "Intel / Apple Silicon"
+    ],
+    "cores": [
+      "自研高级网络内核"
+    ],
+    "protocols": [
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2",
+      "WireGuard"
+    ],
+    "configFormats": [
+      "Surge 配置"
+    ],
+    "pricingModel": "付费买断 + 应用内购买 / Mac 授权",
+    "maintenanceStatus": "商业活跃维护",
+    "officialUrl": "https://nssurge.com/",
+    "downloadChannel": "App Store / 官网",
+    "highlights": "面向开发者与专业用户的网络调试、流量分析与规则代理旗舰工具",
+    "securityNotice": "定位专业网络工具，价格较高，普通翻墙用户通常无需购买。",
+    "lastVerified": "2026-12-01"
+  },
+  {
+    "clientId": "streisand",
+    "name": "Streisand",
+    "category": "third-party",
+    "platforms": [
+      "iOS"
+    ],
+    "architectures": [
+      "ARM64"
+    ],
+    "cores": [
+      "Xray / sing-box 系"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2"
+    ],
+    "configFormats": [
+      "通用订阅",
+      "节点链接"
+    ],
+    "pricingModel": "免费（以 App Store 当期条款为准）",
+    "maintenanceStatus": "持续维护",
+    "officialUrl": "https://apps.apple.com/app/streisand/id6450534064",
+    "downloadChannel": "非国区 App Store",
+    "highlights": "iOS 免费多协议客户端，支持 VLESS/VMess/Trojan/Hysteria",
+    "securityNotice": "需非国区 Apple ID 下载。",
+    "lastVerified": "2026-12-01"
+  },
+  {
+    "clientId": "potatso",
+    "name": "Potatso",
+    "category": "third-party",
+    "platforms": [
+      "iOS"
+    ],
+    "architectures": [
+      "ARM64"
+    ],
+    "cores": [
+      "轻量代理内核"
+    ],
+    "protocols": [
+      "Shadowsocks",
+      "SSR",
+      "SOCKS",
+      "HTTP(S)"
+    ],
+    "configFormats": [
+      "基础节点配置"
+    ],
+    "pricingModel": "免费/内购（以商店为准）",
+    "maintenanceStatus": "功能偏基础",
+    "officialUrl": "https://apps.apple.com/",
+    "downloadChannel": "非国区 App Store（具体包名以商店为准）",
+    "highlights": "基础协议入门客户端，支持 Shadowsocks/SOCKS/HTTP",
+    "securityNotice": "不支持 VLESS/Hysteria 2 等新协议，选购前需核对机场协议。",
+    "lastVerified": "2026-12-01"
+  },
+  {
+    "clientId": "oneclick",
+    "name": "OneClick",
+    "category": "third-party",
+    "platforms": [
+      "iOS"
+    ],
+    "architectures": [
+      "ARM64"
+    ],
+    "cores": [
+      "轻量多协议内核"
+    ],
+    "protocols": [
+      "VMess",
+      "Shadowsocks",
+      "Trojan"
+    ],
+    "configFormats": [
+      "订阅链接"
+    ],
+    "pricingModel": "免费",
+    "maintenanceStatus": "轻量维护",
+    "officialUrl": "https://apps.apple.com/",
+    "downloadChannel": "非国区 App Store",
+    "highlights": "操作简单的 iOS 免费客户端，支持 VMess/SS/Trojan 订阅导入",
+    "securityNotice": "确认机场是否支持对应协议。",
+    "lastVerified": "2026-12-01"
+  },
+  {
+    "clientId": "v2raya",
+    "name": "v2rayA",
+    "category": "third-party",
+    "platforms": [
+      "Linux",
+      "OpenWrt"
+    ],
+    "architectures": [
+      "x64",
+      "ARM64",
+      "ARMv7"
+    ],
+    "cores": [
+      "Xray-core",
+      "v2ray-core"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks"
+    ],
+    "configFormats": [
+      "通用订阅",
+      "节点链接"
+    ],
+    "pricingModel": "免费开源",
+    "maintenanceStatus": "活跃维护",
+    "officialUrl": "https://v2raya.org/",
+    "downloadChannel": "GitHub / Linux 仓库",
+    "highlights": "提供 Web 控制面板与透明代理，适合无桌面环境的 Linux 服务器或网关",
+    "securityNotice": "开放 Web 管理端口时切勿暴露到公网。",
+    "lastVerified": "2026-12-01"
+  },
+  {
+    "clientId": "openclash",
+    "name": "OpenClash",
+    "category": "third-party",
+    "platforms": [
+      "OpenWrt"
+    ],
+    "architectures": [
+      "x86_64",
+      "ARM64",
+      "MIPS"
+    ],
+    "cores": [
+      "Mihomo (Clash.Meta)"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2"
+    ],
+    "configFormats": [
+      "Clash YAML"
+    ],
+    "pricingModel": "免费开源",
+    "maintenanceStatus": "活跃维护",
+    "officialUrl": "https://github.com/vernesong/OpenClash",
+    "downloadChannel": "GitHub Releases / OpenWrt 源",
+    "highlights": "OpenWrt 生态最成熟的透明代理插件，适合家庭多设备全屋分流",
+    "securityNotice": "安装前需确认 OpenWrt 版本、防火墙（iptables vs nftables）与存储空间。",
+    "lastVerified": "2026-12-01"
+  },
+  {
+    "clientId": "passwall2",
+    "name": "PassWall2",
+    "category": "third-party",
+    "platforms": [
+      "OpenWrt"
+    ],
+    "architectures": [
+      "x86_64",
+      "ARM64"
+    ],
+    "cores": [
+      "Xray-core",
+      "sing-box"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2"
+    ],
+    "configFormats": [
+      "通用订阅",
+      "节点链接"
+    ],
+    "pricingModel": "免费开源",
+    "maintenanceStatus": "活跃维护",
+    "officialUrl": "https://github.com/xiaorouji/openwrt-passwall2",
+    "downloadChannel": "GitHub Releases",
+    "highlights": "基于 Xray/sing-box 的 OpenWrt 路由代理工具，支持灵活分流与访问控制",
+    "securityNotice": "需匹配路由器 CPU 架构与内核依赖。",
+    "lastVerified": "2026-12-01"
+  },
+  {
+    "clientId": "nikki",
+    "name": "Nikki",
+    "category": "third-party",
+    "platforms": [
+      "OpenWrt"
+    ],
+    "architectures": [
+      "x86_64",
+      "ARM64"
+    ],
+    "cores": [
+      "Mihomo"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2"
+    ],
+    "configFormats": [
+      "Clash YAML"
+    ],
+    "pricingModel": "免费开源",
+    "maintenanceStatus": "活跃维护",
+    "officialUrl": "https://github.com/nikkinikki-org/OpenWrt-nikki",
+    "downloadChannel": "GitHub Releases",
+    "highlights": "面向新版 OpenWrt 的轻量 Mihomo 透明代理方案",
+    "securityNotice": "项目明确要求 OpenWrt 24.10 及以上版本。",
+    "lastVerified": "2026-12-01"
+  },
+  {
+    "clientId": "homeproxy",
+    "name": "HomeProxy",
+    "category": "third-party",
+    "platforms": [
+      "OpenWrt"
+    ],
+    "architectures": [
+      "x86_64",
+      "ARM64"
+    ],
+    "cores": [
+      "sing-box"
+    ],
+    "protocols": [
+      "VLESS",
+      "VMess",
+      "Trojan",
+      "Shadowsocks",
+      "Hysteria 2",
+      "TUIC"
+    ],
+    "configFormats": [
+      "sing-box / 订阅导入"
+    ],
+    "pricingModel": "免费开源",
+    "maintenanceStatus": "活跃维护",
+    "officialUrl": "https://github.com/immortalwrt/homeproxy",
+    "downloadChannel": "GitHub / ImmortalWrt 源",
+    "highlights": "基于 sing-box 的现代 OpenWrt 路由代理管理界面",
+    "securityNotice": "确认路由器防火墙为 fw4/nftables 架构。",
+    "lastVerified": "2026-12-01"
+  }
+]

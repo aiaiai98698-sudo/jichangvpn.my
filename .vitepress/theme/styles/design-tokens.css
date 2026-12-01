@@ -1,0 +1,231 @@
+/* Dual Connect Studio — Light Comparison Intelligence Design System */
+:root {
+  --dci-bg: #F5F7FA;
+  --dci-surface: #FFFFFF;
+  --dci-primary: #172C46;
+  --dci-primary-soft: #233E61;
+  --dci-airport: #3975B9;
+  --dci-airport-bg: #EAF1FA;
+  --dci-airport-border: #C5DAEE;
+  --dci-vpn: #397C75;
+  --dci-vpn-bg: #EAF4F1;
+  --dci-vpn-border: #C2E0D8;
+  --dci-text: #172B40;
+  --dci-text-muted: #64748B;
+  --dci-border: #DFE6ED;
+  --dci-status-ok: #059669;
+  --dci-status-warn: #D97706;
+  --dci-status-err: #DC2626;
+  --dci-lab-bg: #101D30;
+  --dci-lab-surface: #16263D;
+  --dci-lab-border: #243A57;
+  --dci-lab-text: #E2E8F0;
+  --dci-lab-muted: #94A3B8;
+  --dci-radius: 14px;
+  --dci-radius-sm: 10px;
+  --dci-shadow: 0 4px 20px rgba(23, 44, 70, 0.06);
+  --dci-shadow-hover: 0 10px 28px rgba(23, 44, 70, 0.11);
+
+  /* Override VitePress base tokens to branded light intelligence theme */
+  --vp-c-bg: #F5F7FA;
+  --vp-c-bg-alt: #FFFFFF;
+  --vp-c-bg-soft: #FFFFFF;
+  --vp-c-bg-elv: #FFFFFF;
+  --vp-c-text-1: #172B40;
+  --vp-c-text-2: #475569;
+  --vp-c-text-3: #64748B;
+  --vp-c-divider: #DFE6ED;
+  --vp-c-border: #DFE6ED;
+  --vp-c-brand-1: #172C46;
+  --vp-c-brand-2: #3975B9;
+  --vp-c-brand-3: #397C75;
+  --vp-c-brand-soft: #EAF1FA;
+  --vp-nav-height: 68px;
+  --vp-font-family-base: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
+  --vp-font-family-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+body {
+  background-color: var(--dci-bg);
+  color: var(--dci-text);
+  font-feature-settings: "tnum" 1;
+}
+
+.VPNavBar {
+  background: rgba(255, 255, 255, 0.94) !important;
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--dci-border);
+}
+
+.VPNavBarTitle .logo {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1.5px solid var(--dci-border);
+}
+
+.VPDoc .content-container {
+  max-width: 960px !important;
+}
+
+.vp-doc {
+  background: var(--dci-surface);
+  border: 1px solid var(--dci-border);
+  border-radius: var(--dci-radius);
+  padding: 32px 36px;
+  box-shadow: var(--dci-shadow);
+}
+
+.VPHome .vp-doc {
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  padding: 0;
+}
+
+/* Status Pills */
+.dci-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+.dci-badge--airport { background: var(--dci-airport-bg); color: var(--dci-airport); border: 1px solid var(--dci-airport-border); }
+.dci-badge--vpn { background: var(--dci-vpn-bg); color: var(--dci-vpn); border: 1px solid var(--dci-vpn-border); }
+.dci-badge--primary { background: var(--dci-primary); color: #fff; }
+.dci-badge--ok { background: #ECFDF5; color: var(--dci-status-ok); border: 1px solid #A7F3D0; }
+.dci-badge--warn { background: #FFFBEB; color: var(--dci-status-warn); border: 1px solid #FDE68A; }
+.dci-badge--err { background: #FEF2F2; color: var(--dci-status-err); border: 1px solid #FECACA; }
+.dci-badge--muted { background: #F1F5F9; color: var(--dci-text-muted); border: 1px solid var(--dci-border); }
+
+/* Reusable Card & Button Primitives */
+.dci-card {
+  background: var(--dci-surface);
+  border: 1px solid var(--dci-border);
+  border-radius: var(--dci-radius);
+  padding: 22px;
+  box-shadow: var(--dci-shadow);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+.dci-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--dci-shadow-hover);
+  border-color: #C5D4E4;
+}
+
+.dci-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 10px 18px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none !important;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: all 0.18s ease;
+}
+.dci-btn--primary { background: var(--dci-primary); color: #fff !important; }
+.dci-btn--primary:hover { background: var(--dci-primary-soft); }
+.dci-btn--airport { background: var(--dci-airport); color: #fff !important; }
+.dci-btn--airport:hover { background: #2D629F; }
+.dci-btn--vpn { background: var(--dci-vpn); color: #fff !important; }
+.dci-btn--vpn:hover { background: #2C645E; }
+.dci-btn--ghost { background: #FFFFFF; color: var(--dci-primary) !important; border-color: var(--dci-border); }
+.dci-btn--ghost:hover { background: #F8FAFC; border-color: var(--dci-primary); }
+
+.dci-mono {
+  font-family: var(--vp-font-family-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Responsive Tables */
+.dci-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid var(--dci-border);
+  border-radius: 12px;
+  background: #fff;
+}
+.dci-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  margin: 0 !important;
+}
+.dci-table th {
+  background: #F8FAFC;
+  color: var(--dci-primary);
+  font-weight: 700;
+  text-align: left;
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--dci-border);
+  white-space: nowrap;
+}
+.dci-table td {
+  padding: 11px 14px;
+  border-bottom: 1px solid #EEF2F6;
+  vertical-align: top;
+}
+.dci-table tr:last-child td {
+  border-bottom: none;
+}
+
+/* Staggered subtle entrance animation (never hides static content) */
+@keyframes dciFadeUp {
+  from { opacity: 0.92; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.dci-animate {
+  animation: dciFadeUp 0.35s ease both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dci-animate, .dci-card, .dci-btn {
+    animation: none !important;
+    transition: none !important;
+    transform: none !important;
+  }
+}
+
+/* Evidence Image Gallery */
+.dci-evidence-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 14px;
+  margin: 16px 0 22px;
+}
+.dci-evidence-gallery figure {
+  margin: 0;
+  background: #F8FAFC;
+  border: 1px solid var(--dci-border);
+  border-radius: 10px;
+  overflow: hidden;
+}
+.dci-evidence-gallery img {
+  width: 100%;
+  height: 185px;
+  object-fit: cover;
+  display: block;
+}
+.dci-evidence-gallery figcaption {
+  padding: 8px 10px;
+  font-size: 12px;
+  color: var(--dci-text-muted);
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .vp-doc {
+    padding: 20px 16px 76px;
+    border-radius: 10px;
+  }
+}

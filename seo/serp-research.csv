@@ -1,0 +1,6 @@
+﻿"query","date","engine","locale","intent","gap_opportunity","target_url","priority"
+"机场VPN","2026-12-01","Google/Bing","zh-CN","混合商业+科普","现有结果多为单边广告软文，缺少机场与VPN真实对比工作台与透明价格口径","/","P0"
+"机场与VPN区别","2026-12-01","Google/Bing","zh-CN","知识比较","缺少从协议、续费、客户端生态与风险四维展开的结构化对照表","/compare/airport-vs-vpn/","P0"
+"光速云评测","2026-12-01","Google/Bing","zh-CN","品牌决策","缺少7档完整套餐原文条款、年付实际付款标注与历史测速证据边界说明","/brands/airport/guangsu/","P0"
+"VPN推荐","2026-12-01","Google/Bing","zh-CN","商业决策","常混淆个人VPN、企业VPN与虚拟局域网，缺少续费陷阱计算器","/vpn/","P0"
+"不限时机场","2026-12-01","Google/Bing","zh-CN","购买决策","缺少每GB成本换算与“不限时≠永久运营”风险说明","/pricing/one-time/","P1"

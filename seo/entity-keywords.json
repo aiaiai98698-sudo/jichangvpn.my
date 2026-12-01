@@ -1,0 +1,366 @@
+{
+  "airportBrands": [
+    {
+      "brandId": "guangsu",
+      "name": "光速云",
+      "url": "/brands/airport/guangsu/",
+      "keywords": [
+        "光速云评测",
+        "光速云价格",
+        "光速云套餐",
+        "光速云优惠码"
+      ]
+    },
+    {
+      "brandId": "twilight",
+      "name": "暮光加速",
+      "url": "/brands/airport/twilight/",
+      "keywords": [
+        "暮光加速评测",
+        "暮光加速价格",
+        "暮光加速套餐",
+        "暮光加速优惠码"
+      ]
+    },
+    {
+      "brandId": "flycat",
+      "name": "飞猫云",
+      "url": "/brands/airport/flycat/",
+      "keywords": [
+        "飞猫云评测",
+        "飞猫云价格",
+        "飞猫云套餐",
+        "飞猫云优惠码"
+      ]
+    },
+    {
+      "brandId": "breezenet",
+      "name": "微风网络",
+      "url": "/brands/airport/breezenet/",
+      "keywords": [
+        "微风网络评测",
+        "微风网络价格",
+        "微风网络套餐",
+        "微风网络优惠码"
+      ]
+    },
+    {
+      "brandId": "dalaoyun",
+      "name": "大佬云",
+      "url": "/brands/airport/dalaoyun/",
+      "keywords": [
+        "大佬云评测",
+        "大佬云价格",
+        "大佬云套餐",
+        "大佬云优惠码"
+      ]
+    },
+    {
+      "brandId": "xingdaomeng",
+      "name": "星岛梦",
+      "url": "/brands/airport/xingdaomeng/",
+      "keywords": [
+        "星岛梦评测",
+        "星岛梦价格",
+        "星岛梦套餐",
+        "星岛梦优惠码"
+      ]
+    },
+    {
+      "brandId": "yinxingren",
+      "name": "隐形人",
+      "url": "/brands/airport/yinxingren/",
+      "keywords": [
+        "隐形人评测",
+        "隐形人价格",
+        "隐形人套餐",
+        "隐形人优惠码"
+      ]
+    },
+    {
+      "brandId": "xiaoming-cloud",
+      "name": "小明 Cloud",
+      "url": "/brands/airport/xiaoming-cloud/",
+      "keywords": [
+        "小明 Cloud评测",
+        "小明 Cloud价格",
+        "小明 Cloud套餐",
+        "小明 Cloud优惠码"
+      ]
+    },
+    {
+      "brandId": "wuyou-link",
+      "name": "无忧链接",
+      "url": "/brands/airport/wuyou-link/",
+      "keywords": [
+        "无忧链接评测",
+        "无忧链接价格",
+        "无忧链接套餐",
+        "无忧链接优惠码"
+      ]
+    },
+    {
+      "brandId": "weitu",
+      "name": "唯兔云",
+      "url": "/brands/airport/weitu/",
+      "keywords": [
+        "唯兔云评测",
+        "唯兔云价格",
+        "唯兔云套餐",
+        "唯兔云优惠码"
+      ]
+    },
+    {
+      "brandId": "firefly",
+      "name": "Firefly",
+      "url": "/brands/airport/firefly/",
+      "keywords": [
+        "Firefly评测",
+        "Firefly价格",
+        "Firefly套餐",
+        "Firefly优惠码"
+      ]
+    },
+    {
+      "brandId": "ermaoyun",
+      "name": "二猫云",
+      "url": "/brands/airport/ermaoyun/",
+      "keywords": [
+        "二猫云评测",
+        "二猫云价格",
+        "二猫云套餐",
+        "二猫云优惠码"
+      ]
+    },
+    {
+      "brandId": "yuzhouyun",
+      "name": "宇宙云",
+      "url": "/brands/airport/yuzhouyun/",
+      "keywords": [
+        "宇宙云评测",
+        "宇宙云价格",
+        "宇宙云套餐",
+        "宇宙云优惠码"
+      ]
+    },
+    {
+      "brandId": "u1s1",
+      "name": "U1S1",
+      "url": "/brands/airport/u1s1/",
+      "keywords": [
+        "U1S1评测",
+        "U1S1价格",
+        "U1S1套餐",
+        "U1S1优惠码"
+      ]
+    },
+    {
+      "brandId": "lingmao",
+      "name": "灵猫网络",
+      "url": "/brands/airport/lingmao/",
+      "keywords": [
+        "灵猫网络评测",
+        "灵猫网络价格",
+        "灵猫网络套餐",
+        "灵猫网络优惠码"
+      ]
+    },
+    {
+      "brandId": "jilianyun",
+      "name": "极连云",
+      "url": "/brands/airport/jilianyun/",
+      "keywords": [
+        "极连云评测",
+        "极连云价格",
+        "极连云套餐",
+        "极连云优惠码"
+      ]
+    },
+    {
+      "brandId": "guangnianti",
+      "name": "光年梯",
+      "url": "/brands/airport/guangnianti/",
+      "keywords": [
+        "光年梯评测",
+        "光年梯价格",
+        "光年梯套餐",
+        "光年梯优惠码"
+      ]
+    },
+    {
+      "brandId": "yifanyun",
+      "name": "一翻云",
+      "url": "/brands/airport/yifanyun/",
+      "keywords": [
+        "一翻云评测",
+        "一翻云价格",
+        "一翻云套餐",
+        "一翻云优惠码"
+      ]
+    },
+    {
+      "brandId": "sogoyun",
+      "name": "SOGO云",
+      "url": "/brands/airport/sogoyun/",
+      "keywords": [
+        "SOGO云评测",
+        "SOGO云价格",
+        "SOGO云套餐",
+        "SOGO云优惠码"
+      ]
+    },
+    {
+      "brandId": "kexinyun",
+      "name": "可信云",
+      "url": "/brands/airport/kexinyun/",
+      "keywords": [
+        "可信云评测",
+        "可信云价格",
+        "可信云套餐",
+        "可信云优惠码"
+      ]
+    },
+    {
+      "brandId": "sujie",
+      "name": "速界",
+      "url": "/brands/airport/sujie/",
+      "keywords": [
+        "速界评测",
+        "速界价格",
+        "速界套餐",
+        "速界优惠码"
+      ]
+    },
+    {
+      "brandId": "shanyue",
+      "name": "闪跃",
+      "url": "/brands/airport/shanyue/",
+      "keywords": [
+        "闪跃评测",
+        "闪跃价格",
+        "闪跃套餐",
+        "闪跃优惠码"
+      ]
+    },
+    {
+      "brandId": "quanqiuyun",
+      "name": "全球云",
+      "url": "/brands/airport/quanqiuyun/",
+      "keywords": [
+        "全球云评测",
+        "全球云价格",
+        "全球云套餐",
+        "全球云优惠码"
+      ]
+    },
+    {
+      "brandId": "shandianshu",
+      "name": "闪电鼠",
+      "url": "/brands/airport/shandianshu/",
+      "keywords": [
+        "闪电鼠评测",
+        "闪电鼠价格",
+        "闪电鼠套餐",
+        "闪电鼠优惠码"
+      ]
+    },
+    {
+      "brandId": "yunjiexian",
+      "name": "云界线",
+      "url": "/brands/airport/yunjiexian/",
+      "keywords": [
+        "云界线评测",
+        "云界线价格",
+        "云界线套餐",
+        "云界线优惠码"
+      ]
+    },
+    {
+      "brandId": "liulianyun",
+      "name": "榴莲云",
+      "url": "/brands/airport/liulianyun/",
+      "keywords": [
+        "榴莲云评测",
+        "榴莲云价格",
+        "榴莲云套餐",
+        "榴莲云优惠码"
+      ]
+    },
+    {
+      "brandId": "shenxing",
+      "name": "神行加速",
+      "url": "/brands/airport/shenxing/",
+      "keywords": [
+        "神行加速评测",
+        "神行加速价格",
+        "神行加速套餐",
+        "神行加速优惠码"
+      ]
+    },
+    {
+      "brandId": "huanqiuti",
+      "name": "环球梯",
+      "url": "/brands/airport/huanqiuti/",
+      "keywords": [
+        "环球梯评测",
+        "环球梯价格",
+        "环球梯套餐",
+        "环球梯优惠码"
+      ]
+    },
+    {
+      "brandId": "tiziyun",
+      "name": "梯子云",
+      "url": "/brands/airport/tiziyun/",
+      "keywords": [
+        "梯子云评测",
+        "梯子云价格",
+        "梯子云套餐",
+        "梯子云优惠码"
+      ]
+    },
+    {
+      "brandId": "lingdongyun",
+      "name": "灵动云",
+      "url": "/brands/airport/lingdongyun/",
+      "keywords": [
+        "灵动云评测",
+        "灵动云价格",
+        "灵动云套餐",
+        "灵动云优惠码"
+      ]
+    },
+    {
+      "brandId": "langwang",
+      "name": "浪网",
+      "url": "/brands/airport/langwang/",
+      "keywords": [
+        "浪网评测",
+        "浪网价格",
+        "浪网套餐",
+        "浪网优惠码"
+      ]
+    },
+    {
+      "brandId": "edgenova",
+      "name": "边缘节点 EdgeNova",
+      "url": "/brands/airport/edgenova/",
+      "keywords": [
+        "边缘节点 EdgeNova评测",
+        "边缘节点 EdgeNova价格",
+        "边缘节点 EdgeNova套餐",
+        "边缘节点 EdgeNova优惠码"
+      ]
+    }
+  ],
+  "vpnBrands": [
+    "Proton VPN",
+    "NordVPN",
+    "Urban VPN",
+    "Lantern",
+    "老王VPN",
+    "蚂蚁加速器",
+    "Radmin VPN",
+    "FortiClient VPN"
+  ]
+}

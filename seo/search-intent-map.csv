@@ -1,0 +1,6 @@
+﻿cluster,intent,primary_hub,conversion_path
+机场订阅体系,Commercial + Navigational,/airport/,/brands/airport/guangsu/
+传统VPN体系,Commercial + Informational,/vpn/,/compare/airport-vs-vpn/
+双体系比较,Comparison,/compare/,/help/tools/
+客户端生态,Informational + Navigational,/clients/,/brands/airport/
+网络实验室,Informational + Research,/lab/,/compare/

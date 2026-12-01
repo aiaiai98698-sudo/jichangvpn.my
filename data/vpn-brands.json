@@ -1,0 +1,341 @@
+[
+  {
+    "brandId": "proton-vpn",
+    "slug": "proton-vpn",
+    "name": "Proton VPN",
+    "serviceType": "consumer-vpn",
+    "serviceTypeLabel": "个人商业 VPN",
+    "operator": "Proton AG",
+    "jurisdiction": "瑞士（Swiss Privacy Jurisdiction）",
+    "officialUrl": "https://protonvpn.com/",
+    "freeTier": {
+      "available": true,
+      "summary": "提供官方免费版（不限流量，但节点国家数量、同时连接设备数及部分高级功能受限，以官网当期条款为准）"
+    },
+    "pricingModel": "订阅制（月付 / 1年 / 2年），首期优惠价与续费价通常不同",
+    "firstTermPrice": "按官网当期活动（USD/EUR 计价，待核实实时汇率）",
+    "renewalPrice": "通常按官网标准原价续费，明显高于首期促销价",
+    "deviceLimit": "付费版通常支持多设备同时登录（具体上限以官网方案为准）",
+    "protocols": [
+      "WireGuard",
+      "OpenVPN",
+      "Stealth"
+    ],
+    "splitTunneling": "部分平台原生客户端支持（如 Windows / Android）",
+    "privacyPolicy": "公开无日志政策声明（瑞士法律管辖）",
+    "independentAudit": "公开第三方独立安全审计报告（以官方公布最新年份与审计范围为准）",
+    "refundPolicy": "官方通常提供 30 天退款保障（需核对购买渠道如官网 vs App Store）",
+    "knownLimitations": [
+      "在高度受限网络环境下的直连可用性高度依赖网络运营商与当期协议抗封锁能力，不保证随时可直连",
+      "免费版节点选择受限，高峰期负载与速度波动明显",
+      "续费价格显著高于首期活动价"
+    ],
+    "performanceEvidence": {
+      "status": "unverified",
+      "note": "本站未发布独立跨国实测数据，不将机场测速套用于 Proton VPN"
+    },
+    "suitableFor": [
+      "重视瑞士隐私管辖与开源透明度的用户",
+      "需要官方免费基础加密隧道进行海外公共 Wi-Fi 防护的用户"
+    ],
+    "notSuitableFor": [
+      "高度依赖低延迟 IEPL/IPLC 专线跨境访问的用户",
+      "希望自定义 Clash/Mihomo 细粒度分流规则的用户"
+    ],
+    "dataStatus": "reported",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "brandId": "nordvpn",
+    "slug": "nordvpn",
+    "name": "NordVPN",
+    "serviceType": "consumer-vpn",
+    "serviceTypeLabel": "个人商业 VPN",
+    "operator": "Nord Security",
+    "jurisdiction": "巴拿马",
+    "officialUrl": "https://nordvpn.com/",
+    "freeTier": {
+      "available": false,
+      "summary": "无长期免费版（通常仅提供付费订阅及官方退款期）"
+    },
+    "pricingModel": "多档订阅制（Basic / Plus / Complete 等），1年/2年首期折扣较大，续费恢复标准价",
+    "firstTermPrice": "按官网当期促销（USD 计价，待核实实时汇率）",
+    "renewalPrice": "续费价格显著高于首期优惠价，建议订阅前关闭自动续费或核算 24 个月总成本",
+    "deviceLimit": "官方付费方案支持多台设备同时连接（以官网当期说明为准）",
+    "protocols": [
+      "NordLynx (基于 WireGuard)",
+      "OpenVPN",
+      "NordWhisper"
+    ],
+    "splitTunneling": "Windows / Android 等平台支持应用级分流",
+    "privacyPolicy": "公开无日志政策声明",
+    "independentAudit": "曾多次公布第三方无日志与基础设施审计摘要（以官方公告范围为准）",
+    "refundPolicy": "官网直接购买通常提供 30 天退款保证",
+    "knownLimitations": [
+      "传统商业 VPN 协议在部分严格审查地区连接不稳定，并非专为中国大陆跨境专线优化",
+      "首年低价与次年高额自动续费落差大",
+      "不支持导入 Clash / Shadowrocket 通用机场订阅"
+    ],
+    "performanceEvidence": {
+      "status": "unverified",
+      "note": "无本站独立实测数据"
+    },
+    "suitableFor": [
+      "海外常驻用户、跨国出差隐私加密与海外流媒体切换需求"
+    ],
+    "notSuitableFor": [
+      "需要国内三网直连专线低延迟与灵活按月流量计费的用户"
+    ],
+    "dataStatus": "reported",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "brandId": "urban-vpn",
+    "slug": "urban-vpn",
+    "name": "Urban VPN",
+    "serviceType": "consumer-vpn",
+    "serviceTypeLabel": "个人免费/商业 VPN（P2P 架构警示）",
+    "operator": "Urban Cyber Security Inc.",
+    "jurisdiction": "美国/公开条款为准",
+    "officialUrl": "https://www.urban-vpn.com/",
+    "freeTier": {
+      "available": true,
+      "summary": "桌面端与浏览器扩展提供免费版本，移动端含付费订阅"
+    },
+    "pricingModel": "免费增值模式（Freemium）",
+    "firstTermPrice": "桌面/浏览器扩展免费；移动端按应用商店订阅价",
+    "renewalPrice": "以对应应用商店订阅条款为准",
+    "deviceLimit": "按平台与账号策略",
+    "protocols": [
+      "OpenVPN / 浏览器代理扩展（按平台不同）"
+    ],
+    "splitTunneling": "有限支持",
+    "privacyPolicy": "需高度注意：免费 P2P/住宅共享网络模式通常涉及带宽共享与数据收集条款",
+    "independentAudit": "未见权威独立无日志审计证据",
+    "refundPolicy": "以应用商店或官网条款为准",
+    "knownLimitations": [
+      "免费 P2P 架构可能将用户设备作为他人流量出口，存在显著隐私与法律连带风险",
+      "速度与节点稳定性不可控，不建议用于敏感账号登录或金融/办公场景"
+    ],
+    "performanceEvidence": {
+      "status": "unverified",
+      "note": "无本站独立实测数据"
+    },
+    "suitableFor": [
+      "仅限非敏感公开网页的临时 IP 切换研究（需充分理解 P2P 风险）"
+    ],
+    "notSuitableFor": [
+      "办公、支付、隐私保护、长期稳定跨境连接及 AI 账号高频使用"
+    ],
+    "dataStatus": "reported",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "brandId": "lantern",
+    "slug": "lantern",
+    "name": "Lantern（蓝灯）",
+    "serviceType": "consumer-vpn",
+    "serviceTypeLabel": "个人翻墙/代理 VPN",
+    "operator": "Brave New Software Project, Inc.",
+    "jurisdiction": "美国",
+    "officialUrl": "https://lantern.io/",
+    "freeTier": {
+      "available": true,
+      "summary": "提供有限高速流量的免费版，超出后限速"
+    },
+    "pricingModel": "免费版 + Pro 专业版（1年/2年付费订阅）",
+    "firstTermPrice": "按官方客户端/官网当期标价（待核实）",
+    "renewalPrice": "按官方续费标价",
+    "deviceLimit": "Pro 版支持多台设备（以官网说明为准）",
+    "protocols": [
+      "自研混合代理传输协议"
+    ],
+    "splitTunneling": "客户端内置基础智能分流",
+    "privacyPolicy": "以官方隐私政策为准",
+    "independentAudit": "开源组件可见，整体商业服务无定期全量独立隐私审计",
+    "refundPolicy": "以官方最新支持条款为准",
+    "knownLimitations": [
+      "免费版流量额度较低且高峰期容易限速或断连",
+      "节点可控性与自定义规则能力远弱于 Clash/Mihomo 机场生态"
+    ],
+    "performanceEvidence": {
+      "status": "unverified",
+      "note": "无本站独立实测数据"
+    },
+    "suitableFor": [
+      "仅需极简客户端、偶尔查阅基础海外资料的轻度用户"
+    ],
+    "notSuitableFor": [
+      "需要 4K 流媒体、大流量下载、精准规则分流或多地区原生 IP 的用户"
+    ],
+    "dataStatus": "reported",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "brandId": "laowang-vpn",
+    "slug": "laowang-vpn",
+    "name": "老王VPN",
+    "serviceType": "consumer-vpn",
+    "serviceTypeLabel": "免费广告型移动端 VPN（高风险警示）",
+    "operator": "主体不透明（无公开可核实企业主体）",
+    "jurisdiction": "未公开",
+    "officialUrl": "无统一可核实官网（第三方渠道仿冒包极多）",
+    "freeTier": {
+      "available": true,
+      "summary": "主打免费使用，常伴随广告展示"
+    },
+    "pricingModel": "广告变现 / 免费模式",
+    "firstTermPrice": "免费（隐性隐私与安全成本高）",
+    "renewalPrice": "不适用",
+    "deviceLimit": "通常以移动端为主",
+    "protocols": [
+      "未公开透明说明"
+    ],
+    "splitTunneling": "不支持或极简",
+    "privacyPolicy": "缺少可核实的独立隐私政策与安全审计",
+    "independentAudit": "无",
+    "refundPolicy": "不适用",
+    "knownLimitations": [
+      "运营主体不透明，免费商业模式存在数据采集与广告追踪风险",
+      "搜索引擎中存在大量山寨 APK 与恶意安装包",
+      "节点拥挤、稳定性差，不适合任何重要账号或长期使用"
+    ],
+    "performanceEvidence": {
+      "status": "unverified",
+      "note": "不建议作为主力工具，本站仅做风险科普归档"
+    },
+    "suitableFor": [
+      "无推荐长期使用场景"
+    ],
+    "notSuitableFor": [
+      "所有涉及隐私安全、工作账号、AI 订阅、金融支付及稳定连接的用户"
+    ],
+    "dataStatus": "reported",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "brandId": "ant-accelerator",
+    "slug": "ant-accelerator",
+    "name": "蚂蚁加速器",
+    "serviceType": "network-accelerator",
+    "serviceTypeLabel": "网络加速服务（非标准商业 VPN）",
+    "operator": "主体信息待核实（市面存在同名仿冒应用）",
+    "jurisdiction": "未明确公开",
+    "officialUrl": "待核实（谨防假冒下载站）",
+    "freeTier": {
+      "available": true,
+      "summary": "常见每日签到/限时免费或付费 VIP 模式（不同版本差异大）"
+    },
+    "pricingModel": "签到限时免费 + 会员订阅",
+    "firstTermPrice": "按客户端当期展示（待核实）",
+    "renewalPrice": "待核实",
+    "deviceLimit": "通常限单设备或按 VIP 档位",
+    "protocols": [
+      "专属封装协议（未公开）"
+    ],
+    "splitTunneling": "基础模式切换",
+    "privacyPolicy": "公开透明度低",
+    "independentAudit": "无",
+    "refundPolicy": "待核实",
+    "knownLimitations": [
+      "“加速器”类产品与标准机场订阅或国际审计 VPN 在协议透明度和隐私保障上差异极大",
+      "同名山寨应用多，下载渠道风险高",
+      "不支持第三方开源客户端与自定义规则"
+    ],
+    "performanceEvidence": {
+      "status": "unverified",
+      "note": "无本站独立实测数据"
+    },
+    "suitableFor": [
+      "仅限了解其与机场/国际VPN差异的搜索对比读者"
+    ],
+    "notSuitableFor": [
+      "需要透明协议、开源客户端、多设备及明确隐私条款的用户"
+    ],
+    "dataStatus": "reported",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "brandId": "radmin-vpn",
+    "slug": "radmin-vpn",
+    "name": "Radmin VPN",
+    "serviceType": "virtual-lan",
+    "serviceTypeLabel": "虚拟局域网工具（非翻墙/非机场替代）",
+    "operator": "Famatech Corp.",
+    "jurisdiction": "公开商业软件厂商",
+    "officialUrl": "https://www.radmin-vpn.com/",
+    "freeTier": {
+      "available": true,
+      "summary": "官方提供免费虚拟局域网组网功能"
+    },
+    "pricingModel": "免费软件",
+    "firstTermPrice": "免费",
+    "renewalPrice": "免费",
+    "deviceLimit": "支持多台 Windows 电脑组成虚拟局域网",
+    "protocols": [
+      "虚拟局域网隧道（LAN 组网）"
+    ],
+    "splitTunneling": "仅用于局域网互联，不代理公网跨境出口",
+    "privacyPolicy": "按 Famatech 官方条款",
+    "independentAudit": "非面向匿名翻墙的商业 VPN",
+    "refundPolicy": "不适用",
+    "knownLimitations": [
+      "Radmin VPN 是游戏联机与局域网远程组网工具，不能替代机场订阅或商业翻墙 VPN",
+      "不提供香港/日本/美国等公网跨境出口节点"
+    ],
+    "performanceEvidence": {
+      "status": "unverified",
+      "note": "属于不同产品品类，不与机场测速做横向排名"
+    },
+    "suitableFor": [
+      "Windows 玩家局域网联机（如 Minecraft/泰拉瑞亚）、异地局域网文件共享与远程桌面"
+    ],
+    "notSuitableFor": [
+      "访问海外流媒体、ChatGPT/Claude 等跨境公网代理需求"
+    ],
+    "dataStatus": "verified",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "brandId": "forticlient-vpn",
+    "slug": "forticlient-vpn",
+    "name": "FortiClient VPN",
+    "serviceType": "enterprise-vpn",
+    "serviceTypeLabel": "企业远程接入 VPN（非个人翻墙工具）",
+    "operator": "Fortinet, Inc.",
+    "jurisdiction": "美国（上市网络安全企业）",
+    "officialUrl": "https://www.fortinet.com/support/product-downloads",
+    "freeTier": {
+      "available": true,
+      "summary": "FortiClient VPN-only 客户端可免费下载，但必须连接企业自建 FortiGate 防火墙"
+    },
+    "pricingModel": "免费客户端 + 企业级 FortiGate 硬件/授权体系",
+    "firstTermPrice": "客户端本身免费（需企业提供网关与账号）",
+    "renewalPrice": "企业级授权按组织采购",
+    "deviceLimit": "由企业 IT 管理员策略控制",
+    "protocols": [
+      "IPsec VPN",
+      "SSL VPN"
+    ],
+    "splitTunneling": "由企业 FortiGate 策略决定",
+    "privacyPolicy": "企业级合规与审计日志策略（面向组织管控，非个人匿名）",
+    "independentAudit": "企业安全产品体系",
+    "refundPolicy": "企业采购合同为准",
+    "knownLimitations": [
+      "仅用于员工远程安全接入公司内网，不自带任何公共出口节点",
+      "个人用户无法仅靠安装 FortiClient 实现跨境代理或解锁流媒体"
+    ],
+    "performanceEvidence": {
+      "status": "unverified",
+      "note": "企业内网工具，不与个人机场或消费级 VPN 互替"
+    },
+    "suitableFor": [
+      "使用 Fortinet FortiGate 防火墙的企业员工远程办公"
+    ],
+    "notSuitableFor": [
+      "个人消费者选购翻墙机场或个人商业 VPN"
+    ],
+    "dataStatus": "verified",
+    "updatedAt": "2026-12-01"
+  }
+]

@@ -1,0 +1,89 @@
+{
+  "updatedAt": "2026-12-01",
+  "clusters": {
+    "价格与套餐": [
+      {
+        "title": "20元以内月付机场怎么选？真实套餐、流量边界与避坑计算",
+        "url": "/articles/budget-20-monthly-airport/",
+        "parentCluster": "/pricing/airport/",
+        "intent": "Commercial Investigation"
+      },
+      {
+        "title": "100GB机场流量够用多久？不同场景实测换算与倍率影响",
+        "url": "/articles/traffic-100gb-how-long/",
+        "parentCluster": "/pricing/",
+        "intent": "Informational"
+      }
+    ],
+    "线路与节点": [
+      {
+        "title": "IEPL、IPLC与公网中转有什么区别？如何识别未经验证的专线宣传",
+        "url": "/articles/iepl-vs-iplc-vs-relay/",
+        "parentCluster": "/lab/lines-and-protocols/",
+        "intent": "Informational"
+      },
+      {
+        "title": "机场节点倍率（0.5x/1x/2x/5x）怎么算？高倍率如何悄悄吃掉你的流量",
+        "url": "/articles/airport-multiplier-explained/",
+        "parentCluster": "/lab/",
+        "intent": "Informational"
+      }
+    ],
+    "客户端软件": [
+      {
+        "title": "Clash Verge Rev 安装、导入订阅与 TUN 模式完整配置指南",
+        "url": "/articles/clash-verge-rev-setup/",
+        "parentCluster": "/clients/clash/",
+        "intent": "How-to"
+      },
+      {
+        "title": "Shadowrocket（小火箭）订阅导入、规则分流与 AI 策略组配置步骤",
+        "url": "/articles/shadowrocket-rules-guide/",
+        "parentCluster": "/clients/shadowrocket/",
+        "intent": "How-to"
+      },
+      {
+        "title": "v2rayN（Windows）与 v2rayNG（Android）订阅导入与常见报错处理",
+        "url": "/articles/v2rayn-v2rayng-guide/",
+        "parentCluster": "/clients/android/",
+        "intent": "How-to"
+      }
+    ],
+    "故障排查": [
+      {
+        "title": "所有机场节点突然超时（Timeout）怎么办？6 步快速隔离定位",
+        "url": "/articles/all-nodes-timeout-fix/",
+        "parentCluster": "/help/troubleshooting/",
+        "intent": "Troubleshooting"
+      },
+      {
+        "title": "节点已连接但打不开网页怎么办？系统代理冲突与 DNS 异常修复",
+        "url": "/articles/connected-no-internet-dns/",
+        "parentCluster": "/help/troubleshooting/",
+        "intent": "Troubleshooting"
+      }
+    ],
+    "AI 与流媒体": [
+      {
+        "title": "ChatGPT 提示地区不支持或降智怎么办？节点策略与 Cookie 排障",
+        "url": "/articles/chatgpt-region-error-fix/",
+        "parentCluster": "/scenarios/",
+        "intent": "Troubleshooting"
+      },
+      {
+        "title": "Claude 连接失败与防封号指南：节点 IP 纯净度与地区选择",
+        "url": "/articles/claude-ban-prevention/",
+        "parentCluster": "/scenarios/",
+        "intent": "Informational"
+      }
+    ],
+    "风险与替代": [
+      {
+        "title": "机场临时维护与跑路停运怎么区分？留证步骤与备用替代方案",
+        "url": "/articles/airport-outage-vs-shutdown/",
+        "parentCluster": "/help/risks/",
+        "intent": "Informational"
+      }
+    ]
+  }
+}

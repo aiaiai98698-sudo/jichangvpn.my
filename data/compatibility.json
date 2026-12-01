@@ -1,0 +1,486 @@
+[
+  {
+    "brandId": "guangsu",
+    "brandName": "光速云",
+    "serviceType": "airport-subscription",
+    "clientMode": "both",
+    "proprietaryClient": "reported",
+    "clashVergeRev": "reported",
+    "shadowrocket": "reported",
+    "v2rayN": "conditional",
+    "openClash": "conditional",
+    "protocols": [
+      "VLESS"
+    ],
+    "statusNote": "品牌资料记载支持第三方客户端/通用订阅导入（实际订阅格式以当期面板为准）"
+  },
+  {
+    "brandId": "twilight",
+    "brandName": "暮光加速",
+    "serviceType": "airport-subscription",
+    "clientMode": "unknown",
+    "proprietaryClient": "unknown",
+    "clashVergeRev": "unknown",
+    "shadowrocket": "unknown",
+    "v2rayN": "unknown",
+    "openClash": "unknown",
+    "protocols": [
+      "待核实"
+    ],
+    "statusNote": "资料未明确第三方订阅政策"
+  },
+  {
+    "brandId": "flycat",
+    "brandName": "飞猫云",
+    "serviceType": "airport-subscription",
+    "clientMode": "third-party-only",
+    "proprietaryClient": "unknown",
+    "clashVergeRev": "reported",
+    "shadowrocket": "conditional",
+    "v2rayN": "conditional",
+    "openClash": "conditional",
+    "protocols": [
+      "待核实"
+    ],
+    "statusNote": "品牌资料记载支持第三方客户端/通用订阅导入（实际订阅格式以当期面板为准）"
+  },
+  {
+    "brandId": "breezenet",
+    "brandName": "微风网络",
+    "serviceType": "airport-subscription",
+    "clientMode": "unknown",
+    "proprietaryClient": "unknown",
+    "clashVergeRev": "unknown",
+    "shadowrocket": "unknown",
+    "v2rayN": "unknown",
+    "openClash": "unknown",
+    "protocols": [
+      "VLESS"
+    ],
+    "statusNote": "资料未明确第三方订阅政策"
+  },
+  {
+    "brandId": "dalaoyun",
+    "brandName": "大佬云",
+    "serviceType": "airport-subscription",
+    "clientMode": "both",
+    "proprietaryClient": "reported",
+    "clashVergeRev": "reported",
+    "shadowrocket": "conditional",
+    "v2rayN": "conditional",
+    "openClash": "conditional",
+    "protocols": [
+      "VLESS"
+    ],
+    "statusNote": "品牌资料记载支持第三方客户端/通用订阅导入（实际订阅格式以当期面板为准）"
+  },
+  {
+    "brandId": "xingdaomeng",
+    "brandName": "星岛梦",
+    "serviceType": "airport-subscription",
+    "clientMode": "unknown",
+    "proprietaryClient": "unknown",
+    "clashVergeRev": "unknown",
+    "shadowrocket": "unknown",
+    "v2rayN": "unknown",
+    "openClash": "unknown",
+    "protocols": [
+      "待核实"
+    ],
+    "statusNote": "资料未明确第三方订阅政策"
+  },
+  {
+    "brandId": "yinxingren",
+    "brandName": "隐形人",
+    "serviceType": "airport-subscription",
+    "clientMode": "proprietary-only",
+    "proprietaryClient": "reported",
+    "clashVergeRev": "unsupported",
+    "shadowrocket": "unsupported",
+    "v2rayN": "unsupported",
+    "openClash": "unsupported",
+    "protocols": [
+      "待核实"
+    ],
+    "statusNote": "资料记载仅提供专属客户端下载登录，不提供第三方订阅链接"
+  },
+  {
+    "brandId": "xiaoming-cloud",
+    "brandName": "小明 Cloud",
+    "serviceType": "airport-subscription",
+    "clientMode": "third-party-only",
+    "proprietaryClient": "unknown",
+    "clashVergeRev": "reported",
+    "shadowrocket": "reported",
+    "v2rayN": "conditional",
+    "openClash": "conditional",
+    "protocols": [
+      "VLESS"
+    ],
+    "statusNote": "品牌资料记载支持第三方客户端/通用订阅导入（实际订阅格式以当期面板为准）"
+  },
+  {
+    "brandId": "wuyou-link",
+    "brandName": "无忧链接",
+    "serviceType": "airport-subscription",
+    "clientMode": "third-party-only",
+    "proprietaryClient": "unknown",
+    "clashVergeRev": "reported",
+    "shadowrocket": "conditional",
+    "v2rayN": "conditional",
+    "openClash": "conditional",
+    "protocols": [
+      "待核实"
+    ],
+    "statusNote": "品牌资料记载支持第三方客户端/通用订阅导入（实际订阅格式以当期面板为准）"
+  },
+  {
+    "brandId": "weitu",
+    "brandName": "唯兔云",
+    "serviceType": "airport-subscription",
+    "clientMode": "unknown",
+    "proprietaryClient": "unknown",
+    "clashVergeRev": "unknown",
+    "shadowrocket": "unknown",
+    "v2rayN": "unknown",
+    "openClash": "unknown",
+    "protocols": [
+      "Trojan"
+    ],
+    "statusNote": "资料未明确第三方订阅政策"
+  },
+  {
+    "brandId": "firefly",
+    "brandName": "Firefly",
+    "serviceType": "airport-subscription",
+    "clientMode": "proprietary-only",
+    "proprietaryClient": "reported",
+    "clashVergeRev": "unsupported",
+    "shadowrocket": "unsupported",
+    "v2rayN": "unsupported",
+    "openClash": "unsupported",
+    "protocols": [
+      "VLESS"
+    ],
+    "statusNote": "资料记载仅提供专属客户端下载登录，不提供第三方订阅链接"
+  },
+  {
+    "brandId": "ermaoyun",
+    "brandName": "二猫云",
+    "serviceType": "airport-subscription",
+    "clientMode": "unknown",
+    "proprietaryClient": "unknown",
+    "clashVergeRev": "unknown",
+    "shadowrocket": "unknown",
+    "v2rayN": "unknown",
+    "openClash": "unknown",
+    "protocols": [
+      "VLESS"
+    ],
+    "statusNote": "资料未明确第三方订阅政策"
+  },
+  {
+    "brandId": "yuzhouyun",
+    "brandName": "宇宙云",
+    "serviceType": "airport-subscription",
+    "clientMode": "proprietary-only",
+    "proprietaryClient": "reported",
+    "clashVergeRev": "unsupported",
+    "shadowrocket": "unsupported",
+    "v2rayN": "unsupported",
+    "openClash": "unsupported",
+    "protocols": [
+      "VLESS"
+    ],
+    "statusNote": "资料记载仅提供专属客户端下载登录，不提供第三方订阅链接"
+  },
+  {
+    "brandId": "u1s1",
+    "brandName": "U1S1",
+    "serviceType": "airport-subscription",
+    "clientMode": "unknown",
+    "proprietaryClient": "unknown",
+    "clashVergeRev": "unknown",
+    "shadowrocket": "unknown",
+    "v2rayN": "unknown",
+    "openClash": "unknown",
+    "protocols": [
+      "待核实"
+    ],
+    "statusNote": "资料未明确第三方订阅政策"
+  },
+  {
+    "brandId": "lingmao",
+    "brandName": "灵猫网络",
+    "serviceType": "airport-subscription",
+    "clientMode": "proprietary-only",
+    "proprietaryClient": "reported",
+    "clashVergeRev": "unsupported",
+    "shadowrocket": "unsupported",
+    "v2rayN": "unsupported",
+    "openClash": "unsupported",
+    "protocols": [
+      "待核实"
+    ],
+    "statusNote": "资料记载仅提供专属客户端下载登录，不提供第三方订阅链接"
+  },
+  {
+    "brandId": "jilianyun",
+    "brandName": "极连云",
+    "serviceType": "airport-subscription",
+    "clientMode": "both",
+    "proprietaryClient": "reported",
+    "clashVergeRev": "reported",
+    "shadowrocket": "conditional",
+    "v2rayN": "conditional",
+    "openClash": "conditional",
+    "protocols": [
+      "待核实"
+    ],
+    "statusNote": "品牌资料记载支持第三方客户端/通用订阅导入（实际订阅格式以当期面板为准）"
+  },
+  {
+    "brandId": "guangnianti",
+    "brandName": "光年梯",
+    "serviceType": "airport-subscription",
+    "clientMode": "both",
+    "proprietaryClient": "reported",
+    "clashVergeRev": "reported",
+    "shadowrocket": "conditional",
+    "v2rayN": "conditional",
+    "openClash": "conditional",
+    "protocols": [
+      "VLESS"
+    ],
+    "statusNote": "品牌资料记载支持第三方客户端/通用订阅导入（实际订阅格式以当期面板为准）"
+  },
+  {
+    "brandId": "yifanyun",
+    "brandName": "一翻云",
+    "serviceType": "airport-subscription",
+    "clientMode": "unknown",
+    "proprietaryClient": "unknown",
+    "clashVergeRev": "unknown",
+    "shadowrocket": "unknown",
+    "v2rayN": "unknown",
+    "openClash": "unknown",
+    "protocols": [
+      "VLESS-Reality",
+      "Shadowsocks",
+      "Hysteria 2"
+    ],
+    "statusNote": "资料未明确第三方订阅政策"
+  },
+  {
+    "brandId": "sogoyun",
+    "brandName": "SOGO云",
+    "serviceType": "airport-subscription",
+    "clientMode": "proprietary-only",
+    "proprietaryClient": "reported",
+    "clashVergeRev": "unsupported",
+    "shadowrocket": "unsupported",
+    "v2rayN": "unsupported",
+    "openClash": "unsupported",
+    "protocols": [
+      "VLESS"
+    ],
+    "statusNote": "资料记载仅提供专属客户端下载登录，不提供第三方订阅链接"
+  },
+  {
+    "brandId": "kexinyun",
+    "brandName": "可信云",
+    "serviceType": "airport-subscription",
+    "clientMode": "third-party-only",
+    "proprietaryClient": "unknown",
+    "clashVergeRev": "reported",
+    "shadowrocket": "conditional",
+    "v2rayN": "conditional",
+    "openClash": "conditional",
+    "protocols": [
+      "VLESS"
+    ],
+    "statusNote": "品牌资料记载支持第三方客户端/通用订阅导入（实际订阅格式以当期面板为准）"
+  },
+  {
+    "brandId": "sujie",
+    "brandName": "速界",
+    "serviceType": "airport-subscription",
+    "clientMode": "both",
+    "proprietaryClient": "reported",
+    "clashVergeRev": "reported",
+    "shadowrocket": "conditional",
+    "v2rayN": "conditional",
+    "openClash": "conditional",
+    "protocols": [
+      "VLESS"
+    ],
+    "statusNote": "品牌资料记载支持第三方客户端/通用订阅导入（实际订阅格式以当期面板为准）"
+  },
+  {
+    "brandId": "shanyue",
+    "brandName": "闪跃",
+    "serviceType": "airport-subscription",
+    "clientMode": "proprietary-only",
+    "proprietaryClient": "reported",
+    "clashVergeRev": "unsupported",
+    "shadowrocket": "unsupported",
+    "v2rayN": "unsupported",
+    "openClash": "unsupported",
+    "protocols": [
+      "待核实"
+    ],
+    "statusNote": "资料记载仅提供专属客户端下载登录，不提供第三方订阅链接"
+  },
+  {
+    "brandId": "quanqiuyun",
+    "brandName": "全球云",
+    "serviceType": "airport-subscription",
+    "clientMode": "proprietary-only",
+    "proprietaryClient": "reported",
+    "clashVergeRev": "unsupported",
+    "shadowrocket": "unsupported",
+    "v2rayN": "unsupported",
+    "openClash": "unsupported",
+    "protocols": [
+      "Trojan",
+      "Shadowsocks"
+    ],
+    "statusNote": "资料记载仅提供专属客户端下载登录，不提供第三方订阅链接"
+  },
+  {
+    "brandId": "shandianshu",
+    "brandName": "闪电鼠",
+    "serviceType": "airport-subscription",
+    "clientMode": "both",
+    "proprietaryClient": "reported",
+    "clashVergeRev": "reported",
+    "shadowrocket": "conditional",
+    "v2rayN": "conditional",
+    "openClash": "conditional",
+    "protocols": [
+      "VLESS"
+    ],
+    "statusNote": "品牌资料记载支持第三方客户端/通用订阅导入（实际订阅格式以当期面板为准）"
+  },
+  {
+    "brandId": "yunjiexian",
+    "brandName": "云界线",
+    "serviceType": "airport-subscription",
+    "clientMode": "both",
+    "proprietaryClient": "reported",
+    "clashVergeRev": "reported",
+    "shadowrocket": "conditional",
+    "v2rayN": "conditional",
+    "openClash": "conditional",
+    "protocols": [
+      "VLESS"
+    ],
+    "statusNote": "品牌资料记载支持第三方客户端/通用订阅导入（实际订阅格式以当期面板为准）"
+  },
+  {
+    "brandId": "liulianyun",
+    "brandName": "榴莲云",
+    "serviceType": "airport-subscription",
+    "clientMode": "both",
+    "proprietaryClient": "reported",
+    "clashVergeRev": "reported",
+    "shadowrocket": "conditional",
+    "v2rayN": "conditional",
+    "openClash": "conditional",
+    "protocols": [
+      "待核实"
+    ],
+    "statusNote": "品牌资料记载支持第三方客户端/通用订阅导入（实际订阅格式以当期面板为准）"
+  },
+  {
+    "brandId": "shenxing",
+    "brandName": "神行加速",
+    "serviceType": "airport-subscription",
+    "clientMode": "both",
+    "proprietaryClient": "reported",
+    "clashVergeRev": "reported",
+    "shadowrocket": "conditional",
+    "v2rayN": "conditional",
+    "openClash": "conditional",
+    "protocols": [
+      "VLESS"
+    ],
+    "statusNote": "品牌资料记载支持第三方客户端/通用订阅导入（实际订阅格式以当期面板为准）"
+  },
+  {
+    "brandId": "huanqiuti",
+    "brandName": "环球梯",
+    "serviceType": "airport-subscription",
+    "clientMode": "both",
+    "proprietaryClient": "reported",
+    "clashVergeRev": "reported",
+    "shadowrocket": "conditional",
+    "v2rayN": "conditional",
+    "openClash": "conditional",
+    "protocols": [
+      "VLESS"
+    ],
+    "statusNote": "品牌资料记载支持第三方客户端/通用订阅导入（实际订阅格式以当期面板为准）"
+  },
+  {
+    "brandId": "tiziyun",
+    "brandName": "梯子云",
+    "serviceType": "airport-subscription",
+    "clientMode": "both",
+    "proprietaryClient": "reported",
+    "clashVergeRev": "reported",
+    "shadowrocket": "conditional",
+    "v2rayN": "conditional",
+    "openClash": "conditional",
+    "protocols": [
+      "VLESS"
+    ],
+    "statusNote": "品牌资料记载支持第三方客户端/通用订阅导入（实际订阅格式以当期面板为准）"
+  },
+  {
+    "brandId": "lingdongyun",
+    "brandName": "灵动云",
+    "serviceType": "airport-subscription",
+    "clientMode": "unknown",
+    "proprietaryClient": "unknown",
+    "clashVergeRev": "unknown",
+    "shadowrocket": "unknown",
+    "v2rayN": "unknown",
+    "openClash": "unknown",
+    "protocols": [
+      "VLESS",
+      "Trojan"
+    ],
+    "statusNote": "资料未明确第三方订阅政策"
+  },
+  {
+    "brandId": "langwang",
+    "brandName": "浪网",
+    "serviceType": "airport-subscription",
+    "clientMode": "unknown",
+    "proprietaryClient": "unknown",
+    "clashVergeRev": "unknown",
+    "shadowrocket": "unknown",
+    "v2rayN": "unknown",
+    "openClash": "unknown",
+    "protocols": [
+      "待核实"
+    ],
+    "statusNote": "资料未明确第三方订阅政策"
+  },
+  {
+    "brandId": "edgenova",
+    "brandName": "边缘节点 EdgeNova",
+    "serviceType": "airport-subscription",
+    "clientMode": "unknown",
+    "proprietaryClient": "unknown",
+    "clashVergeRev": "unknown",
+    "shadowrocket": "unknown",
+    "v2rayN": "unknown",
+    "openClash": "unknown",
+    "protocols": [
+      "待核实"
+    ],
+    "statusNote": "资料未明确第三方订阅政策"
+  }
+]
